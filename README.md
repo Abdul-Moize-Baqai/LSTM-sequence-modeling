@@ -146,19 +146,6 @@ Both datasets are downloaded automatically when needed. No TensorFlow or Keras i
 
 Datasets, generated outputs and model weights are excluded from version control by default. To reproduce the full reference experiments, use the default training commands rather than the smaller verification runs.
 
-## Repository Structure
-
-```text
-pytorch-sequence-modeling/
-├── stock_forecasting.py    # LSTM and RNN forecasting
-├── sentiment_analysis.py   # LSTM sentiment classification
-├── imdb_data.py            # Dataset loading and preprocessing
-├── training.py             # Shared training and evaluation utilities
-├── requirements.txt        # Python dependencies
-├── .gitignore              # Version control exclusions
-└── README.md               # Project documentation
-```
-
 ## Technologies
 
 Python · PyTorch · NumPy · Pandas · Scikit-learn · Matplotlib · Yahoo Finance

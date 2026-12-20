@@ -1,0 +1,22 @@
+{
+  "dataset": "IMDb",
+  "framework": "PyTorch",
+  "seed": 42,
+  "best_epoch": 9,
+  "embedding_dim": 64,
+  "units": 64,
+  "learning_rate": 0.001,
+  "batch_size": 64,
+  "train_samples": 20000,
+  "validation_samples": 5000,
+  "test_samples": 25000,
+  "vocab_size": 10000,
+  "max_length": 200,
+  "threshold": 0.5,
+  "test_loss": 0.4419493399810791,
+  "accuracy": 0.81604,
+  "precision_positive": 0.8309457987769121,
+  "recall_positive": 0.79352,
+  "f1_positive": 0.8118017759954168,
+  "roc_auc": 0.8906758432
+}

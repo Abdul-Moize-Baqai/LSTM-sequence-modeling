@@ -1,0 +1,30 @@
+{
+  "ticker": "GOOGL",
+  "framework": "PyTorch",
+  "seed": 42,
+  "best_epochs": {
+    "LSTM": 2,
+    "SimpleRNN": 1
+  },
+  "units": 50,
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "source": "Yahoo Finance",
+  "first_observation": "2010-01-04",
+  "last_observation": "2024-11-29",
+  "first_validation_target": "2020-06-10",
+  "first_test_target": "2021-12-06",
+  "lookback": 60,
+  "target_windows": {
+    "train": 2566,
+    "val": 376,
+    "test": 751
+  },
+  "scaler_min": 10.912663459777832,
+  "scaler_max": 76.24349975585938,
+  "next_trading_observation_estimates_usd": {
+    "Persistence": 168.9499969482422,
+    "LSTM": 100.91454315185547,
+    "SimpleRNN": 84.33618927001953
+  }
+}

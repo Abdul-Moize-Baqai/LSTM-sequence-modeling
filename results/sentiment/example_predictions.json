@@ -1,0 +1,12 @@
+[
+  {
+    "review": "The acting was excellent and the story was wonderful.",
+    "positive_probability": 0.9624519348144531,
+    "label": "Positive"
+  },
+  {
+    "review": "The movie was boring and the writing was terrible.",
+    "positive_probability": 0.04771272465586662,
+    "label": "Negative"
+  }
+]

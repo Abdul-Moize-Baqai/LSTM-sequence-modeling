@@ -1,0 +1,15 @@
+Reference run environment
+Python 3.12.16
+Platform: Linux CPU
+torch==2.16.0+cpu
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+yfinance==1.9.0
+
+Commands (equivalent dataset and default training settings):
+python stock_forecasting.py --device cpu --threads 3
+python sentiment_analysis.py --device cpu --threads 5
+
+Seed: 42
